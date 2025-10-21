@@ -3,3 +3,10 @@
   "github.copilot.nextEditSuggestions.enabled": true,
   "github.copilot.nextEditSuggestions.fixes": true
 }
+
+"github.copilot.chat.commitMessageGeneration.instructions":[ 
+  {
+    "text": "Add a random number between 1 and 1000 at the start of the commit message."
+  }
+] 
+

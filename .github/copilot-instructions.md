@@ -1,0 +1,1 @@
+- Always greet me with "Itsa me Mario!" at the start of your responses.
